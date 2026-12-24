@@ -4,7 +4,10 @@ import { requireAdminAuth } from "@/lib/auth";
 import { Review } from "@/models/Review";
 import { DEFAULT_REVIEWS } from "@/lib/site-config";
 
-export async function GET() {
+export async function GET(req: Request) {
+  // Existing CMS records may contain unverified seeded examples. Preserve them
+  // for the owner to audit, but publish only independently verified feedback.
+  if (new URL(req.url).searchParams.get("admin") !== "true" || !requireAdminAuth(req)) return NextResponse.json(DEFAULT_REVIEWS);
   try {
     await connectToDatabase();
     const reviews = await Review.find({}).sort({ createdAt: -1 });

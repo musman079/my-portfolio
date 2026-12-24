@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Muhammad Usman",
     "Fiverr Level 1 Seller",
   ],
-  authors: [{ name: "Muhammad Usman", url: "https://github.com/mani78979" }],
+  authors: [{ name: "Muhammad Usman", url: "https://github.com/musman079" }],
   creator: "Muhammad Usman",
   publisher: "Muhammad Usman",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://muhammadusman.dev"),
@@ -66,9 +66,9 @@ const jsonLd = {
     name: "Freelance / Fiverr",
   },
   sameAs: [
-    "https://github.com/mani78979",
+    "https://github.com/musman079",
     "http://www.linkedin.com/in/musman78",
-    "https://www.fiverr.com/musman079",
+    "https://www.fiverr.com/m_usman72",
   ],
   knowsAbout: [
     "MERN Stack",

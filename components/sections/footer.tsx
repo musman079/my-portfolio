@@ -17,7 +17,7 @@ interface FooterProps {
 export function Footer({
   footerBio = "Full-Stack MERN Developer • Available for Global Freelance Work",
   copyrightText = "Muhammad Usman. Built with Next.js 15 & Tailwind CSS.",
-  githubUrl = "https://github.com/mani78979",
+  githubUrl = "https://github.com/musman079",
   linkedinUrl = "https://www.linkedin.com/in/musman78",
   email = "usmankousar772@gmail.com",
 }: FooterProps) {

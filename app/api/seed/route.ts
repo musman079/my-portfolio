@@ -11,7 +11,6 @@ import {
   DEFAULT_PROJECTS,
   DEFAULT_SKILLS,
   DEFAULT_SERVICES,
-  DEFAULT_REVIEWS,
 } from "@/lib/site-config";
 
 export async function POST(req: Request) {
@@ -69,14 +68,6 @@ export async function POST(req: Request) {
     if (serviceCount === 0) {
       await Service.insertMany(
         DEFAULT_SERVICES.map(({ id, ...svc }) => svc)
-      );
-    }
-
-    // Seed Reviews
-    const reviewCount = await Review.countDocuments();
-    if (reviewCount === 0) {
-      await Review.insertMany(
-        DEFAULT_REVIEWS.map(({ id, ...r }) => r)
       );
     }
 

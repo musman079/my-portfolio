@@ -4,7 +4,7 @@ export const DEFAULT_SITE_CONFIG = {
   title: "Full-Stack Developer",
   bio: "Dedicated Full-Stack Developer with a focus on the MERN stack — MongoDB, Express.js, React, and Node.js.",
   resumeUrl: "https://drive.google.com/file/d/1L8iT_FWQeu5zaE9CWjt7kEoik7iMzb51/view?usp=sharing",
-  location: "Faisalabad, Pakistan • Working with Global Clients",
+  location: "Rawalpindi, Pakistan • Working with Global Clients",
   available: true,
   availableText: "Available for Freelance & Full-Stack Roles",
   typingRoles: [
@@ -17,9 +17,9 @@ export const DEFAULT_SITE_CONFIG = {
   email: "usmankousar772@gmail.com",
   whatsapp: "+92 318 9053287",
   whatsappUrl: "https://wa.me/923189053287",
-  github: "https://github.com/mani78979",
+  github: "https://github.com/musman079",
   linkedin: "http://www.linkedin.com/in/musman78",
-  fiverrUrl: "https://www.fiverr.com/musman079",
+  fiverrUrl: "https://www.fiverr.com/m_usman72",
   fiverrRating: "5.0",
   fiverrLevel: "Level 1",
   aboutHeading: "About Me",
@@ -110,7 +110,7 @@ export const DEFAULT_PROJECTS = [
     category: "Full-Stack MERN",
     description: "A modern collaborative note-taking and knowledge base app with markdown support, user authentication, and rate-limited APIs.",
     tech: ["MongoDB", "Express.js", "React", "Node.js", "Tailwind CSS", "JWT"],
-    github: "https://github.com/mani78979/mern-thinkboard",
+    github: "https://github.com/musman079/mern-thinkboard",
     live: "https://mern-thinkboard-production-56fc.up.railway.app/",
     accentColor: "#f59e0b",
     details: ["JWT Authentication with refresh tokens", "Full markdown syntax parser", "Rate-limited Express.js REST APIs"],
@@ -122,7 +122,7 @@ export const DEFAULT_PROJECTS = [
     category: "Mobile & AI",
     description: "Cross-platform mobile application analyzing urban growth and satellite imagery using TensorFlow Lite and GeoJSON mapping.",
     tech: ["Flutter", "Dart", "Firebase", "TensorFlow Lite", "GIS Data"],
-    github: "https://github.com/mani78979/GeoSpatial-Analysis-for-Better-Urbanization-of-Faisalabad-City",
+    github: "https://github.com/musman079/GeoSpatial-Analysis-for-Better-Urbanization-of-Faisalabad-City",
     live: "",
     accentColor: "#0ea5e9",
     details: ["TensorFlow Lite offline machine learning model", "Interactive GeoJSON maps", "Firebase cloud synchronization"],
@@ -141,12 +141,5 @@ export const DEFAULT_PROJECTS = [
   },
 ];
 
-export const DEFAULT_REVIEWS = [
-  { id:"1", name:"john_d***",  country:"🇺🇸 United States", rating:5, review:"Exceptional work! Usman built our full-stack web app ahead of schedule with very clean code. Great communication throughout.",   date:"2 weeks ago",  project:"MERN Stack Web App"      },
-  { id:"2", name:"sarah_m***", country:"🇬🇧 United Kingdom", rating:5, review:"Outstanding developer! Delivered exactly what we needed for our React dashboard. Professional attitude and top-quality code.",    date:"1 month ago",  project:"React Dashboard"          },
-  { id:"3", name:"ahmed_k***", country:"🇸🇦 Saudi Arabia", rating:5, review:"Very professional and talented. Fixed our Node.js app bugs quickly and improved performance significantly. 5 stars!",            date:"1 month ago",  project:"Node.js Bug Fix"          },
-  { id:"4", name:"lucas_b***", country:"🇩🇪 Germany",        rating:5, review:"Top-tier developer. Built our MongoDB API integration flawlessly with proper documentation. Will definitely hire again.",        date:"2 months ago", project:"MongoDB API Integration"  },
-  { id:"5", name:"priya_s***", country:"🇮🇳 India",          rating:5, review:"Excellent experience! Responsive, talented, and delivers quality work every time. Built our company website perfectly.",         date:"2 months ago", project:"Company Website"          },
-  { id:"6", name:"mike_r***",  country:"🇺🇸 United States", rating:5, review:"Usman is a rockstar developer. Understood requirements immediately and delivered a polished product. Best freelancer on Fiverr.", date:"3 months ago", project:"Full Stack E-commerce"     },
-];
-
+// Public testimonials are added only after their original Fiverr feedback is verified.
+export const DEFAULT_REVIEWS: { id: string; name: string; country: string; rating: number; review: string; date: string; project: string }[] = [];

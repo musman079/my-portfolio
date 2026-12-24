@@ -276,7 +276,7 @@ export default function AdminPage() {
       const [settData, projData, revData, skillData, svcData, inqData, anaData] = await Promise.all([
         adminFetch("/api/profile").then(r => r.json()).catch(() => null),
         adminFetch("/api/projects").then(r => r.json()).catch(() => null),
-        adminFetch("/api/reviews").then(r => r.json()).catch(() => null),
+        adminFetch("/api/reviews?admin=true").then(r => r.json()).catch(() => null),
         adminFetch("/api/skills").then(r => r.json()).catch(() => null),
         adminFetch("/api/services").then(r => r.json()).catch(() => null),
         adminFetch("/api/contact").then(r => r.json()).catch(() => null),

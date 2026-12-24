@@ -6,7 +6,7 @@ const ProfileSchema = new Schema({
   title: { type: String, default: "Full-Stack Developer" },
   bio: { type: String, default: "Dedicated Full-Stack Developer with a focus on the MERN stack — MongoDB, Express.js, React, and Node.js." },
   resumeUrl: { type: String, default: "https://drive.google.com/file/d/1L8iT_FWQeu5zaE9CWjt7kEoik7iMzb51/view?usp=sharing" },
-  location: { type: String, default: "Faisalabad, Pakistan • Working with Global Clients" },
+  location: { type: String, default: "Rawalpindi, Pakistan • Working with Global Clients" },
   available: { type: Boolean, default: true },
   availableText: { type: String, default: "Available for Freelance & Full-Stack Roles" },
 
@@ -26,9 +26,9 @@ const ProfileSchema = new Schema({
   email: { type: String, default: "usmankousar772@gmail.com" },
   whatsapp: { type: String, default: "+92 318 9053287" },
   whatsappUrl: { type: String, default: "https://wa.me/923189053287" },
-  github: { type: String, default: "https://github.com/mani78979" },
+  github: { type: String, default: "https://github.com/musman079" },
   linkedin: { type: String, default: "http://www.linkedin.com/in/musman78" },
-  fiverrUrl: { type: String, default: "https://www.fiverr.com/musman079" },
+  fiverrUrl: { type: String, default: "https://www.fiverr.com/m_usman72" },
   fiverrRating: { type: String, default: "5.0" },
   fiverrLevel: { type: String, default: "Level 1" },
 

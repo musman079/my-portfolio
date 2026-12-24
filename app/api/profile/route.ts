@@ -11,7 +11,12 @@ export async function GET() {
     if (!profile) {
       profile = await Profile.create(DEFAULT_SITE_CONFIG);
     }
-    return NextResponse.json({ ...DEFAULT_SITE_CONFIG, ...profile.toObject(), id: profile._id.toString() });
+    const current = { ...DEFAULT_SITE_CONFIG, ...profile.toObject(), id: profile._id.toString() };
+    // Update known outdated values without overwriting other CMS content.
+    if (["https://www.fiverr.com/musman079", "https://www.fiverr.com/s/K383BqW"].includes(current.fiverrUrl)) current.fiverrUrl = DEFAULT_SITE_CONFIG.fiverrUrl;
+    if (current.github === "https://github.com/mani78979") current.github = DEFAULT_SITE_CONFIG.github;
+    if (current.location === "Faisalabad, Pakistan • Working with Global Clients" || current.location === "Faisalabad, Pakistan") current.location = DEFAULT_SITE_CONFIG.location;
+    return NextResponse.json(current);
   } catch (error) {
     return NextResponse.json(DEFAULT_SITE_CONFIG);
   }

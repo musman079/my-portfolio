@@ -133,7 +133,7 @@ export default function Portfolio() {
       fetch("/api/profile").then((r) => r.json()).catch(() => null),
     ]).then(([projects, reviews, skills, services, profile]) => {
       if (Array.isArray(projects) && projects.length) setDynProjects(projects);
-      if (Array.isArray(reviews) && reviews.length) setDynReviews(reviews);
+      if (Array.isArray(reviews)) setDynReviews(reviews);
       if (Array.isArray(skills) && skills.length) setDynSkills(skills);
       if (Array.isArray(services) && services.length) setDynServices(services);
       if (profile && profile.name)
@@ -434,7 +434,7 @@ export default function Portfolio() {
       <ProjectsSection
         projects={dynProjects}
         onSelectProject={(p) => setSelectedProject(p)}
-        githubUrl={dynProfile.github || "https://github.com/mani78979"}
+        githubUrl={dynProfile.github || "https://github.com/musman079"}
       />
 
       <div className="section-divider max-w-5xl" />

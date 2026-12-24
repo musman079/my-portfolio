@@ -22,7 +22,7 @@
 
   <!-- Badges Row 2: Status & Ratings -->
   <p align="center">
-    <a href="https://www.fiverr.com/musman079"><img src="https://img.shields.io/badge/Fiverr-Level%201%20Seller%20★5.0-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr Status" /></a>
+    <a href="https://www.fiverr.com/m_usman72"><img src="https://img.shields.io/badge/Fiverr-Level%201%20Seller%20★5.0-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr Status" /></a>
     <img src="https://img.shields.io/badge/Performance-120_FPS_Canvas-ff5722?style=for-the-badge&logo=speedtest&logoColor=white" alt="120 FPS" />
     <img src="https://img.shields.io/badge/Audio-Web_Audio_API-9c27b0?style=for-the-badge&logo=audio-technica&logoColor=white" alt="Web Audio API" />
     <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License" />
@@ -308,7 +308,7 @@ my-portfolio/
   "category": "Full-Stack MERN",
   "description": "Modern note-taking platform with markdown support, user authentication, and rate-limited APIs.",
   "tech": ["MongoDB", "Express.js", "React", "Node.js", "Tailwind CSS", "JWT"],
-  "github": "https://github.com/mani78979/mern-thinkboard",
+  "github": "https://github.com/musman079/mern-thinkboard",
   "live": "https://mern-thinkboard-production-56fc.up.railway.app/",
   "accentColor": "#f59e0b",
   "details": [
@@ -344,10 +344,10 @@ my-portfolio/
 #### Sample JSON Payload:
 ```json
 {
-  "name": "john_d***",
+  "name": "Example client (sample only)",
   "country": "🇺🇸 United States",
   "rating": 5,
-  "review": "Exceptional work! Usman built our full-stack web app ahead of schedule with very clean code.",
+  "review": "Example only. Replace with independently verified Fiverr feedback.",
   "date": "2 weeks ago",
   "project": "MERN Stack Web App"
 }
@@ -451,7 +451,7 @@ const ProjectSchema = new Schema({
 ## 🤝 About the Author & Global Client Network
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=1,14,23&height=120&section=header&text=Muhammad%20Usman&fontSize=32&fontColor=ffffff&desc=Dedicated%20Full-Stack%20MERN%20Engineer%20•%20Faisalabad,%20Pakistan&descFontSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=1,14,23&height=120&section=header&text=Muhammad%20Usman&fontSize=32&fontColor=ffffff&desc=Dedicated%20Full-Stack%20MERN%20Engineer%20•%20Rawalpindi,%20Pakistan&descFontSize=15" width="100%" />
 </div>
 
 <br />
@@ -476,7 +476,7 @@ const ProjectSchema = new Schema({
     <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Usman-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://www.fiverr.com/musman079">
+  <a href="https://www.fiverr.com/m_usman72">
     <img src="https://img.shields.io/badge/Fiverr-Level%201%20Seller%20(5.0★)-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" />
   </a>
   &nbsp;

@@ -53,7 +53,7 @@ export function ContactSection({
   email = "usmankousar772@gmail.com",
   whatsapp = "+92 318 9053287",
   whatsappUrl = "https://wa.me/923189053287",
-  fiverrUrl = "https://www.fiverr.com/musman079",
+  fiverrUrl = "https://www.fiverr.com/m_usman72",
   contactForm,
   setContactForm,
   onSubmit,
@@ -253,7 +253,7 @@ export function ContactSection({
                         Fiverr Seller
                       </div>
                       <div className="text-sm font-semibold text-foreground">
-                        fiverr.com/{fiverrUrl?.split("/").pop() || "musman079"}
+                        fiverr.com/{fiverrUrl?.split("/").pop() || "m_usman72"}
                       </div>
                     </div>
                   </div>
