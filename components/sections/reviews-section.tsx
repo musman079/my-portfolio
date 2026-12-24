@@ -32,7 +32,7 @@ export function ReviewsSection({
   reviews,
   fiverrRating = "5.0",
   fiverrLevel = "Level 1",
-  fiverrUrl = "https://www.fiverr.com/musman079",
+  fiverrUrl = "https://www.fiverr.com/m_usman72",
 }: ReviewsSectionProps) {
   return (
     <section
@@ -58,11 +58,11 @@ export function ReviewsSection({
             Fiverr Testimonials
           </h2>
           <p className="text-muted-foreground mt-3 max-w-xl mx-auto">
-            100% verified 5-star ratings from international clients across the globe.
+            View original client feedback directly on my Fiverr profile.
           </p>
         </ScrollReveal>
 
-        <ScrollReveal className="flex flex-wrap items-center justify-center gap-5 mb-12 glass-card rounded-2xl px-8 py-5 max-w-xl mx-auto">
+        {reviews.length > 0 && fiverrRating && fiverrLevel && <ScrollReveal className="flex flex-wrap items-center justify-center gap-5 mb-12 glass-card rounded-2xl px-8 py-5 max-w-xl mx-auto">
           <div className="flex items-center gap-2">
             <div className="flex gap-0.5">
               {[1, 2, 3, 4, 5].map((s) => (
@@ -90,13 +90,12 @@ export function ReviewsSection({
               View Profile <ExternalLink className="h-3 w-3" />
             </Button>
           </a>
-        </ScrollReveal>
+        </ScrollReveal>}
 
         {reviews.length === 0 ? (
           <ScrollReveal className="text-center py-12 px-6 rounded-2xl glass-card border border-border border-dashed max-w-md mx-auto">
             <p className="text-sm font-medium text-muted-foreground">
-              New client reviews are coming soon! Check back later or view live
-              feedback on Fiverr.
+              For genuine client reviews, visit my Fiverr profile.
             </p>
           </ScrollReveal>
         ) : (

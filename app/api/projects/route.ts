@@ -9,7 +9,14 @@ export async function GET() {
     await connectToDatabase();
     const projects = await Project.find({}).sort({ createdAt: -1 });
     // Map _id to id for frontend compatibility
-    const mapped = projects.map((p) => ({ ...p.toObject(), id: p._id.toString() }));
+    const mapped = projects.map((p) => {
+      const project = p.toObject();
+      const knownLinks: Record<string, string> = {
+        "https://github.com/mani78979/mern-thinkboard": "https://github.com/musman079/mern-thinkboard",
+        "https://github.com/mani78979/GeoSpatial-Analysis-for-Better-Urbanization-of-Faisalabad-City": "https://github.com/musman079/GeoSpatial-Analysis-for-Better-Urbanization-of-Faisalabad-City",
+      };
+      return { ...project, github: knownLinks[project.github] || project.github, id: p._id.toString() };
+    });
     return NextResponse.json(mapped);
   } catch (error) {
     console.error("Failed to fetch projects from DB, falling back to defaults:", error);

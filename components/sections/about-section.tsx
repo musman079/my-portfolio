@@ -139,7 +139,7 @@ export function AboutSection({ profile, stats, onScrollTo }: AboutSectionProps) 
                   <MapPin className="w-3.5 h-3.5 text-amber-500" />
                   <span>
                     {profile.location ||
-                      "Faisalabad, Pakistan • Working with Global Clients"}
+                      "Rawalpindi, Pakistan • Working with Global Clients"}
                   </span>
                 </motion.div>
 
@@ -265,7 +265,7 @@ export function AboutSection({ profile, stats, onScrollTo }: AboutSectionProps) 
                       style={{ color: "#1dbf73" }}
                     >
                       <Star className="h-3 w-3 fill-current" />{" "}
-                      {profile.fiverrRating || "5.0"} on Fiverr
+                      {profile.fiverrRating ? `${profile.fiverrRating} on Fiverr` : "Fiverr Freelancer"}
                     </div>
                   </motion.div>
                 </MotionTiltCard>

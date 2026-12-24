@@ -221,7 +221,7 @@ export function HeroSection({
             >
               {[
                 {
-                  href: profile.github || "https://github.com/mani78979",
+                  href: profile.github || "https://github.com/musman079",
                   icon: <Github className="h-5 w-5" />,
                   label: "GitHub",
                 },
@@ -255,7 +255,7 @@ export function HeroSection({
 
               {/* Fiverr */}
               <motion.a
-                href={profile.fiverrUrl || "https://www.fiverr.com/musman079"}
+                href={profile.fiverrUrl || "https://www.fiverr.com/m_usman72"}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Fiverr"
@@ -306,7 +306,7 @@ export function HeroSection({
                 whileHover={{ scale: 1.08, y: -5 }}
               >
                 <Star className="h-4 w-4 text-amber-500 fill-amber-500" />
-                <span>{profile.fiverrRating || "5.0"} Rating on Fiverr</span>
+                <span>{profile.fiverrRating ? `${profile.fiverrRating} Rating on Fiverr` : "Fiverr Freelancer"}</span>
               </motion.div>
               <motion.div
                 className="absolute -top-3 -right-3 glass px-3.5 py-2 rounded-2xl shadow-xl hidden sm:flex items-center gap-2 text-xs font-semibold"

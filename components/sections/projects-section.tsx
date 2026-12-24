@@ -40,7 +40,7 @@ interface ProjectsSectionProps {
 export function ProjectsSection({
   projects,
   onSelectProject,
-  githubUrl = "https://github.com/mani78979",
+  githubUrl = "https://github.com/musman079",
 }: ProjectsSectionProps) {
   const [projectFilter, setProjectFilter] = useState<string>("All");
 

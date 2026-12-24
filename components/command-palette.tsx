@@ -142,19 +142,19 @@ export function CommandPalette({ isOpen, onClose, onOpenTerminal, onCopyEmail }:
       icon: ExternalLink,
       action: () => {
         playClickSound()
-        window.open("https://www.fiverr.com/musman079", "_blank")
+        window.open("https://www.fiverr.com/m_usman72", "_blank")
         onClose()
       },
       keywords: ["fiverr", "freelance", "hire", "gig"],
     },
     {
       id: "soc-github",
-      label: "Open GitHub Profile (@mani78979)",
+      label: "Open GitHub Profile (@musman079)",
       category: "Social & Contact",
       icon: ExternalLink,
       action: () => {
         playClickSound()
-        window.open("https://github.com/mani78979", "_blank")
+        window.open("https://github.com/musman079", "_blank")
         onClose()
       },
       keywords: ["github", "code", "repos"],

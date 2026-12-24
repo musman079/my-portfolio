@@ -147,7 +147,7 @@ Available Commands:
 1. ThinkBoard - Full-Stack MERN Note-taking App with Markdown & Auth
    Live: https://mern-thinkboard-production-56fc.up.railway.app/
 2. GeoSpatial Urbanization - Flutter + TensorFlow Lite AI Analysis
-   GitHub: https://github.com/mani78979/GeoSpatial-Analysis-for-Better-Urbanization-of-Faisalabad-City
+   GitHub: https://github.com/musman079/GeoSpatial-Analysis-for-Better-Urbanization-of-Faisalabad-City
 3. Dev Portfolio - Next.js 15, TypeScript & Interactive 3D Effects
           `.trim(),
         })
@@ -166,7 +166,7 @@ Available Commands:
         newLines.push({
           id: (Date.now() + 1).toString(),
           type: "success",
-          text: "📧 Email: usmankousar772@gmail.com\n💬 WhatsApp: +92 318 9053287\n💼 LinkedIn: linkedin.com/in/musman78\n⭐ Fiverr: fiverr.com/musman079",
+          text: "📧 Email: usmankousar772@gmail.com\n💬 WhatsApp: +92 318 9053287\n💼 LinkedIn: linkedin.com/in/musman78\n⭐ Fiverr: fiverr.com/m_usman72",
         })
         break
 
@@ -200,7 +200,7 @@ Available Commands:
         break
 
       case "fiverr":
-        window.open("https://www.fiverr.com/musman079", "_blank")
+        window.open("https://www.fiverr.com/m_usman72", "_blank")
         newLines.push({
           id: (Date.now() + 1).toString(),
           type: "success",
@@ -209,7 +209,7 @@ Available Commands:
         break
 
       case "github":
-        window.open("https://github.com/mani78979", "_blank")
+        window.open("https://github.com/musman079", "_blank")
         newLines.push({
           id: (Date.now() + 1).toString(),
           type: "success",
